@@ -1,12 +1,15 @@
-// Skeleton UI — shown while API data loads (covers: Skeleton UI)
-
 export default function SkeletonCard() {
   return (
     <div className="skeleton-card">
-      <div className="skeleton-line wide"></div>
-      <div className="skeleton-line medium"></div>
-      <div className="skeleton-line short"></div>
-      <div className="skeleton-line medium"></div>
+      <div style={{ display: "flex", alignItems: "center", gap: "14px", marginBottom: "4px" }}>
+        <div className="skeleton-line" style={{ width: "48px", height: "48px", borderRadius: "14px", flexShrink: 0 }} />
+        <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: "8px" }}>
+          <div className="skeleton-line wide" />
+          <div className="skeleton-line short" />
+        </div>
+      </div>
+      <div className="skeleton-line medium" style={{ marginTop: "8px" }} />
+      <div className="skeleton-line short" />
     </div>
   );
 }
